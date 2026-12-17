@@ -9,7 +9,7 @@
 >
 > **Why this project exists**
 >
-> -   It grew out of the [Minute of Silence](https://github.com/ChernegaSergiy/minute-of-silence) desktop app. After adding settings export/import and local-network settings transfer, I wanted to build firmware for an ESP32-class microcontroller that could be configured from the app and behave the same way as it does.
+> -   It grew out of the [Minute of Silence](https://github.com/khvylyna/minute-of-silence) desktop app. After adding settings export/import and local-network settings transfer, I wanted to build firmware for an ESP32-class microcontroller that could be configured from the app and behave the same way as it does.
 > -   The goal was an affordable solution for village councils and schools, sold at the cost of its components rather than at a commercial markup. Commercial air-raid alert units on the market are listed at roughly UAH 4,000-9,500 (for example, an audio module at UAH 8,499). With a feature such as air-raid alerts, the most expensive parts of this device would have been the amplifier with a loudspeaker and a roaming provider's subscription.
 >
 > **Why it is archived**
@@ -19,12 +19,12 @@
 >
 > The code stays available as a reference. If you have the hardware and the time to take this further, you are welcome to fork it under the terms of the license.
 
-[![CI](https://github.com/ChernegaSergiy/minute-of-silence-device/actions/workflows/ci.yml/badge.svg)](https://github.com/ChernegaSergiy/minute-of-silence-device/actions)
+[![CI](https://github.com/khvylyna/minute-of-silence-device/actions/workflows/ci.yml/badge.svg)](https://github.com/khvylyna/minute-of-silence-device/actions)
 [![License: CSSM Unlimited License v2.0](https://img.shields.io/badge/License-CSSM%20Unlimited%20License%20v2.0-blue.svg?logo=opensourceinitiative)](LICENSE)
 
 **Minute of Silence Device** is an autonomous IoT device built with bare-metal Rust (`no_std`) for the **ESP32-WROOM-32** microcontroller. It schedules the daily memorial ceremony for 09:00 using NTP time synchronization and can output supported audio files through an external I2S DAC. Physical audio playback has not yet been verified with a DAC and speaker.
 
-The firmware reuses the core domain logic and data contracts directly from [khvylyna-core](https://github.com/ChernegaSergiy/minute-of-silence/tree/main/crates/khvylyna-core), sharing the exact same ceremony configuration, block sequencing, and validation rules as the desktop application.
+The firmware reuses the core domain logic and data contracts directly from [khvylyna-core](https://github.com/khvylyna/minute-of-silence/tree/main/crates/khvylyna-core), sharing the exact same ceremony configuration, block sequencing, and validation rules as the desktop application.
 
 ## Hardware Specifications
 
