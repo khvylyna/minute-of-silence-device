@@ -20,7 +20,6 @@
 > The code stays available as a reference. If you have the hardware and the time to take this further, you are welcome to fork it under the terms of the license.
 
 [![CI](https://github.com/khvylyna/minute-of-silence-device/actions/workflows/ci.yml/badge.svg)](https://github.com/khvylyna/minute-of-silence-device/actions)
-[![License: CSSM Unlimited License v2.0](https://img.shields.io/badge/License-CSSM%20Unlimited%20License%20v2.0-blue.svg?logo=opensourceinitiative)](LICENSE)
 
 **Minute of Silence Device** is an autonomous IoT device built with bare-metal Rust (`no_std`) for the **ESP32-WROOM-32** microcontroller. It schedules the daily memorial ceremony for 09:00 using NTP time synchronization and can output supported audio files through an external I2S DAC. Physical audio playback has not yet been verified with a DAC and speaker.
 
